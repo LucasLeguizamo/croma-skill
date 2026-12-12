@@ -30,4 +30,6 @@ python3 scripts/croma-cost.py --write client/costs.json   # cuando Croma agregue
 node --test client/                                       # pruebas, sin red
 ```
 
-El catálogo de endpoints y su documentación son de Croma; este repo no los copia, los enlaza.
+## Licencia
+
+[MIT](LICENSE) para la skill, el cliente y los scripts. La API, el catálogo de endpoints y su documentación son de Croma y se rigen por [sus términos](https://usecroma.com/en/terms); este repo no los copia, los enlaza. `client/costs.json` solo guarda el costo de cada path, derivado del OpenAPI público.

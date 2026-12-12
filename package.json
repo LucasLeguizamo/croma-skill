@@ -6,5 +6,8 @@
     "test": "node --test client/",
     "costs": "python3 scripts/croma-cost.py --write client/costs.json"
   },
-  "engines": { "node": ">=22" }
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
 }
