@@ -1,6 +1,7 @@
 ---
 name: croma
 description: Usar la API de Croma (api.croma.run, datos oficiales de gobierno de Colombia y otros 11 países) gastando la menor cantidad de créditos posible. Usar cuando una tarea consulta SECOP, RUES, DIAN (factura por CUFE), Contraloría, Procuraduría, PEP, DANE, TerriData u otra fuente de Croma; cuando hay que integrar Croma en una app; o cuando hay que estimar o reducir el gasto de créditos. Trae un cliente TypeScript sin dependencias con caché, fusión de llamadas, presupuesto duro y ledger, y un script que da el costo real de cada endpoint desde el OpenAPI.
+license: MIT (esta skill y el cliente). La API y su catálogo son de Croma, con sus propios términos.
 ---
 
 # Croma con créditos contados
