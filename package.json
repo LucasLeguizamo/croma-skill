@@ -1,0 +1,10 @@
+{
+  "name": "croma-skill",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test client/",
+    "costs": "python3 scripts/croma-cost.py --write client/costs.json"
+  },
+  "engines": { "node": ">=22" }
+}

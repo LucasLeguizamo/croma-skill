@@ -1,0 +1,3 @@
+.croma-cache/
+node_modules/
+.env
