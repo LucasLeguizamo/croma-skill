@@ -25,7 +25,7 @@ Costos verificados con `scripts/croma-cost.py` contra el OpenAPI (dic 2026). Re-
 Cortar en cuanto haya un rechazo definitivo; no pagar lo caro si lo barato ya decidió.
 
 1. `secop/profile` (1) → contratos, mayor contrato, **sanciones**, rep. legal, dirección/teléfono/email (para detectar vínculos compartidos). Sanción grave → **parar**.
-2. `funcion-publica-pep/person` (1) sobre el rep. legal.
+2. `funcion-publica-pep/person` (1) sobre el rep. legal. **Ojo:** en `secop/profile`, `supplier.legal_rep_document` trae el NIT de la empresa; usar el `legal_rep_document` del contrato (tipo cédula) o RUES `related_parties`.
 3. `rues/entity-by-nit` (10) → fecha de matrícula, CIIU, estado y renovación, rep. legales.
 4. Solo si 1–3 no rechazaron y el monto lo justifica: `contraloria/fiscal-records` (10) y `procuraduria/disciplinary-records` (10) sobre el rep. legal.
 
